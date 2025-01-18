@@ -1,4 +1,3 @@
-# Coding Standard
 The specification of this standard exists to document and define the organisation and naming convention of code to create a well structured and cohesive project. 
 
 > [!WARNING]
