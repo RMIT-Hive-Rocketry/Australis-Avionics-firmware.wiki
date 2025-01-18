@@ -1,4 +1,4 @@
-The specification of this standard exists to document and define the organisation and naming convention of code to create a well structured and cohesive project. 
+The specification of this standard exists to document and define the organisation and naming convention of code to create a well structured, cohesive project. 
 
 > [!WARNING]
 > This document is grossly out of date and currently included only for the sake of editing in the future. Some information may still apply, however you should not consider these guidelines gospel.
